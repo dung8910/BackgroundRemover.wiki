@@ -6,4 +6,3 @@ Mirror: flip image
 Position: change position of image in screen, zoom in/out
 Try on: try your image with a body
 If have any question, contact me at dung8910@gmail.com
-![](https://drive.google.com/open?id=0B2oA1QjWDDvub2xMU181elItNjQ)
